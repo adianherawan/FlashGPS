@@ -67,5 +67,13 @@
         />
 
     </PreferenceCategory>
+    <PreferenceCategory android:title="GrabFood API Settings">
+    <EditTextPreference
+    android:key="grab_token"
+    android:title="Grab Token (x-mts-ssid)"
+    android:summary="Ketuk untuk memasukkan/mengubah token API Grab"
+    android:dialogTitle="Masukkan Token Grab"
+    android:persistent="false" /> <!-- TAMBAHKAN INI -->
+</PreferenceCategory>
 
 </PreferenceScreen>

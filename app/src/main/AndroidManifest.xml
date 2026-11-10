@@ -35,6 +35,8 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        
+        <activity android:name=".ui.OutletActivity" android:exported="false" />
 
         <service
             android:name=".utils.JoystickService"
